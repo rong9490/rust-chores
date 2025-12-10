@@ -1,0 +1,6 @@
+[workspace]
+
+resolver = "3"
+members = ["statistic_box"]
+default-members = ["statistic_box"]
+exclude = []
